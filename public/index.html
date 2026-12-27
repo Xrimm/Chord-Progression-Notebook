@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chord Progression Notebook</title><link rel="stylesheet" href="style.css"></head><body>
+<h1>Chord Progression Notebook</h1>
+<main>
+<section>
+  <h2 id="formTitle">Catat progression</h2>
+  <label>Import file MIDI <input type="file" id="file" accept=".mid,.midi"></label>
+  <div class="row">
+    <label>Key <select id="key"></select></label>
+    <label>Mode input <select id="mode"><option value="name">Nama chord</option><option value="roman">Angka romawi</option></select></label>
+  </div>
+  <label>Chord (pisahkan dengan spasi) <input id="chords" placeholder="C Am F G"></label>
+  <div id="preview" class="chords" aria-live="polite"></div>
+  <label>Genre / mood <input id="genre" maxlength="50" placeholder="Pop, santai"></label>
+  <label>Catatan referensi <textarea id="note" maxlength="500"></textarea></label>
+  <div class="row"><button id="play">Putar</button><button id="save" class="main">Simpan</button><button id="reset">Kosongkan</button></div>
+  <p id="msg" role="status"></p>
+</section>
+<section>
+  <h2>Koleksi</h2>
+  <div class="row">
+    <label>Cari genre <input id="fGenre"></label>
+    <label>Filter key <select id="fKey"><option value="">Semua key</option></select></label>
+  </div>
+  <ul id="list"></ul>
+</section>
+</main>
+<script src="/vendor/Midi.js"></script><script src="music.js"></script><script src="app.js"></script>
+</body></html>
