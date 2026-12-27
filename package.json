@@ -1,0 +1,2 @@
+{"name":"chord-notebook","version":"1.0.0","scripts":{"start":"node server.js","test":"node --test"},
+"dependencies":{"@tonejs/midi":"2.0.28","express":"4.21.2","mysql2":"3.11.5"}}
